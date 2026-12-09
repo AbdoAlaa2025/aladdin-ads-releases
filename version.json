@@ -1,9 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "0.1.4",
- "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.4-vc5/aladdin-ads-0.1.4-vc5.apk",
- "sha256": "f5d0a9c46fd04ba3adb09605481b257e9cfa3b24b0e66c671b5538ab57c9b385",
- "size": 17185228,
- "notes_ar": "التطبيق بقى يفتح فاضي تمامًا: صفر طلبات وصفر عملاء وصفر مبالغ، ومفيش أي بيانات تجريبية. والنسخة دي كمان بتشيل البيانات التجريبية القديمة من أي جهاز متثبت عليه النسخ اللي فاتت، وبتحتفظ بأي حاجة المستخدم دخلها بنفسه. شاشة الإحصائيات بقت على أرقام حقيقية بس، والشاشات الفاضية بتقول «مفيش طلبات لسه، اضغط + لإضافة طلب».",
- "patches": []
+  "version": "0.1.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.5-vc6/aladdin-ads-0.1.5-vc6.apk",
+  "sha256": "74a55f6ad0015b07f074e9d5293bd73cefa4598c95e09420749e130cf23804cd",
+  "notes": "أسعار وأعمال الموقع + عمود مدفوع في التصدير. من غير أي بيانات تجريبية.",
+  "package": "com.aladdinadv.ads"
 }
