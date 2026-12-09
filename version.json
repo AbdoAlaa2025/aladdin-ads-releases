@@ -1,8 +1,8 @@
 {
-  "version": "0.1.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.5-vc6/aladdin-ads-0.1.5-vc6.apk",
-  "sha256": "74a55f6ad0015b07f074e9d5293bd73cefa4598c95e09420749e130cf23804cd",
-  "notes": "أسعار وأعمال الموقع + عمود مدفوع في التصدير. من غير أي بيانات تجريبية.",
+  "version": "0.1.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.6-vc7/aladdin-ads-0.1.6-vc7.apk",
+  "sha256": "1c7438239568419f19780ea5fb22740ba16c727c0ac0eb1ab292c18fe50b91da",
+  "notes": "الباقات الـ32 والإعلانات المنشورة مربوطة بباقاتها مع علامة مؤكد/تقديري. قناة تحديث داخلي.",
   "package": "com.aladdinadv.ads"
 }
