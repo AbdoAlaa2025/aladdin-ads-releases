@@ -1,8 +1,8 @@
 {
-  "version": "0.1.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.6-vc7/aladdin-ads-0.1.6-vc7.apk",
-  "sha256": "1c7438239568419f19780ea5fb22740ba16c727c0ac0eb1ab292c18fe50b91da",
-  "notes": "الباقات الـ32 والإعلانات المنشورة مربوطة بباقاتها مع علامة مؤكد/تقديري. قناة تحديث داخلي.",
+  "version": "0.1.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.7-vc8/aladdin-ads-0.1.7-vc8.apk",
+  "sha256": "4a9c197c74968c14072a1a4393f638d5dde56e13784a69d64d59d2aeac5b4e8d",
+  "notes": "إصلاح مسار التثبيت: شاشة التثبيت بتتفتح والتطبيق في المقدمة بس، مع إذن التثبيت وزرار افتح المثبت.",
   "package": "com.aladdinadv.ads"
 }
