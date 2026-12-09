@@ -1,9 +1,9 @@
 {
- "versionCode": 3,
- "versionName": "0.1.2",
- "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.2-vc3/aladdin-ads-0.1.2-vc3.apk",
- "sha256": "59ede7176ab52e284a2195fab1d4e38058db137bdfc87e5c96bad7474dac5333",
+ "versionCode": 4,
+ "versionName": "0.1.3",
+ "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.3-vc4/aladdin-ads-0.1.3-vc4.apk",
+ "sha256": "a2763e3b70ca0e05d45103e96d20ed5669f752ad603b717a20d21178a9b2106a",
  "size": 17185096,
- "notes_ar": "الاستيراد بقى بزرار «اختار ملف»: بيفتح ملفات الموبايل ويقرا ملف الـCSV اللي يختاره، وفيه كمان خانة لصق زي الأول. ولو استوردت نفس الملف تاني، الطلبات الموجودين بيتخطّوا (مفيش تكرار) وبيقولك كام واحد كان موجود قبل كده.",
+ "notes_ar": "إصلاح استيراد الملفات الجاية من إكسل: بقى بيتجاهل علامة BOM في أول الملف والمسافات الزيادة في سطر العناوين، فالاستيراد بيمشي على أي ملف CSV مهما كان مصدره. ومعاه اللي في 0.1.2: «اختار ملف» من ملفات الموبايل، ومنع تكرار الطلبات لو استوردت نفس الملف مرتين.",
  "patches": []
 }
