@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.0-vc12/aladdin-ads-0.3.0-vc12.apk",
-  "sha256": "8296ed2219944e006023665b2541e0b487b76a5beccbf1a1195497451f4a260d",
-  "notes": "نظام وألوان موقع علاء الدين جوه التطبيق: خلفية فاتحة #f5f4f4 وكروت بيضا وأحمر #df4c4c، خط Almarai، والصفحة الرئيسية بقت بانل جملة الشركة + بانل الأقسام + بانل الوصول السريع. نفس الوظايف زي ما هي.",
+  "version": "0.3.1",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.1-vc13/aladdin-ads-0.3.1-vc13.apk",
+  "sha256": "7f5c525c9e2662ea72b341a2103183a73d2b9b3088328976408abf9bd8e10f5e",
+  "notes": "خط Almarai بقى الخط الافتراضي لكل نص في التطبيق من غير استثناء — القوايم المنسدلة والتلميحات وتسميات الرسم البياني وأسماء الشهور.",
   "package": "com.aladdinadv.wirdads"
 }
