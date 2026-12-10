@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.2.0-vc10/aladdin-ads-0.2.0-vc10.apk",
-  "sha256": "61a8699a40b671797a6c1030f54b6469aa21ab1e26a3b404b00ea7a4cd8d2032",
-  "notes": "إعادة بناء كاملة بنفس الشاشات والتصميم المعتمد (كحلي وذهبي، Cairo، كروت زجاجية): النهاردة، الطلبات بفلاتر المراحل، العملاء، كارت العميل، الأنواع والأسعار، الإحصائيات، وأكتر. الربط مع فكرة شغال باللينك العميق aladdinads://customer?id=… . التحديث بينزل فوق النسخة القديمة بنفس الباكدج فبياناتك (الطلبات والعملاء) بتفضل زي ما هي، وفيه تحديث داخلي «حدّث الآن» جوه التطبيق.",
+  "version": "0.2.1",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.2.1-vc11/aladdin-ads-0.2.1-vc11.apk",
+  "sha256": "fe5d0a0b3eb6a04a1dc9cdebabc4fc252f6b64540e3c7e53818d2e462f24e8fb",
+  "notes": "إصلاحات: شريط فلاتر الطلبات ومربع البحث بقوا كاملين جوه الشاشة، رقم تليفون العميل بيتقرا صح من الشمال لليمين، والشعار الرسمي بقى مكان المربع الذهبي.",
   "package": "com.aladdinadv.wirdads"
 }
