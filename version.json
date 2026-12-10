@@ -1,8 +1,8 @@
 {
-  "version": "0.1.7",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.1.7-vc8/aladdin-ads-0.1.7-vc8.apk",
-  "sha256": "4a9c197c74968c14072a1a4393f638d5dde56e13784a69d64d59d2aeac5b4e8d",
-  "notes": "إصلاح مسار التثبيت: شاشة التثبيت بتتفتح والتطبيق في المقدمة بس، مع إذن التثبيت وزرار افتح المثبت.",
-  "package": "com.aladdinadv.ads"
+  "version": "0.2.0",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.2.0-vc10/aladdin-ads-0.2.0-vc10.apk",
+  "sha256": "61a8699a40b671797a6c1030f54b6469aa21ab1e26a3b404b00ea7a4cd8d2032",
+  "notes": "إعادة بناء كاملة بنفس الشاشات والتصميم المعتمد (كحلي وذهبي، Cairo، كروت زجاجية): النهاردة، الطلبات بفلاتر المراحل، العملاء، كارت العميل، الأنواع والأسعار، الإحصائيات، وأكتر. الربط مع فكرة شغال باللينك العميق aladdinads://customer?id=… . التحديث بينزل فوق النسخة القديمة بنفس الباكدج فبياناتك (الطلبات والعملاء) بتفضل زي ما هي، وفيه تحديث داخلي «حدّث الآن» جوه التطبيق.",
+  "package": "com.aladdinadv.wirdads"
 }
