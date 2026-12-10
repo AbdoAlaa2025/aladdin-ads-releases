@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.1-vc13/aladdin-ads-0.3.1-vc13.apk",
-  "sha256": "7f5c525c9e2662ea72b341a2103183a73d2b9b3088328976408abf9bd8e10f5e",
-  "notes": "خط Almarai بقى الخط الافتراضي لكل نص في التطبيق من غير استثناء — القوايم المنسدلة والتلميحات وتسميات الرسم البياني وأسماء الشهور.",
+  "version": "0.3.2",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.2-vc14/aladdin-ads-0.3.2-vc14.apk",
+  "sha256": "0f8a4d92a393a6d6fce2cf4c758d426991f6c697e4a0db6df9ca338323b8d127",
+  "notes": "زرار الرجوع بقى أيقونة Material سليمة بدل الرمز الناقص، وأسماء الشهور بقت ظاهرة تحت أعمدة الرسم البياني في الإحصائيات بخط Almarai.",
   "package": "com.aladdinadv.wirdads"
 }
