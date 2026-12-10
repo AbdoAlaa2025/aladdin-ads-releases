@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.2.1-vc11/aladdin-ads-0.2.1-vc11.apk",
-  "sha256": "fe5d0a0b3eb6a04a1dc9cdebabc4fc252f6b64540e3c7e53818d2e462f24e8fb",
-  "notes": "إصلاحات: شريط فلاتر الطلبات ومربع البحث بقوا كاملين جوه الشاشة، رقم تليفون العميل بيتقرا صح من الشمال لليمين، والشعار الرسمي بقى مكان المربع الذهبي.",
+  "version": "0.3.0",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.0-vc12/aladdin-ads-0.3.0-vc12.apk",
+  "sha256": "8296ed2219944e006023665b2541e0b487b76a5beccbf1a1195497451f4a260d",
+  "notes": "نظام وألوان موقع علاء الدين جوه التطبيق: خلفية فاتحة #f5f4f4 وكروت بيضا وأحمر #df4c4c، خط Almarai، والصفحة الرئيسية بقت بانل جملة الشركة + بانل الأقسام + بانل الوصول السريع. نفس الوظايف زي ما هي.",
   "package": "com.aladdinadv.wirdads"
 }
