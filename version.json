@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.2-vc14/aladdin-ads-0.3.2-vc14.apk",
-  "sha256": "0f8a4d92a393a6d6fce2cf4c758d426991f6c697e4a0db6df9ca338323b8d127",
-  "notes": "زرار الرجوع بقى أيقونة Material سليمة بدل الرمز الناقص، وأسماء الشهور بقت ظاهرة تحت أعمدة الرسم البياني في الإحصائيات بخط Almarai.",
+  "version": "0.3.3",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.3-vc15/aladdin-ads-0.3.3-vc15.apk",
+  "sha256": "1c940ef9bf1851138e5a859f338f16af164a35205d12288bf82a57da393b984d",
+  "notes": "ألوان وتقسيمة موقع الشركة: لايت مود بس، أساسي أحمر #df4c4c وخلفية #f5f4f4 وأسطح بيضاء وحدود #dee2e6، والشعار اتشال من الهيدر (مكانه صفحة حول التطبيق والملكية الفكرية).",
   "package": "com.aladdinadv.wirdads"
 }
