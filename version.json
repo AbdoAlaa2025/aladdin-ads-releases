@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.3-vc15/aladdin-ads-0.3.3-vc15.apk",
-  "sha256": "1c940ef9bf1851138e5a859f338f16af164a35205d12288bf82a57da393b984d",
-  "notes": "ألوان وتقسيمة موقع الشركة: لايت مود بس، أساسي أحمر #df4c4c وخلفية #f5f4f4 وأسطح بيضاء وحدود #dee2e6، والشعار اتشال من الهيدر (مكانه صفحة حول التطبيق والملكية الفكرية).",
+  "version": "0.3.4",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.4-vc16/aladdin-ads-0.3.4-vc16.apk",
+  "sha256": "b8d78cc1530db416cacc0d47780ae205cdaa3b4cacbd4c3af750bee22fb60514",
+  "notes": "صفحة «حول التطبيق والملكية الفكرية»: الشعار الدهبي الرسمي، عن التطبيق والشركة والخدمات، و١٢ بند ملكية فكرية بالقانون المصري ٨٢/٢٠٠٢، وبيانات التواصل.",
   "package": "com.aladdinadv.wirdads"
 }
