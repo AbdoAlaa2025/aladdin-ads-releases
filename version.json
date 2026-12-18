@@ -1,8 +1,8 @@
 {
-  "version": "0.3.4",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.4-vc16/aladdin-ads-0.3.4-vc16.apk",
-  "sha256": "b8d78cc1530db416cacc0d47780ae205cdaa3b4cacbd4c3af750bee22fb60514",
-  "notes": "صفحة «حول التطبيق والملكية الفكرية»: الشعار الدهبي الرسمي، عن التطبيق والشركة والخدمات، و١٢ بند ملكية فكرية بالقانون المصري ٨٢/٢٠٠٢، وبيانات التواصل.",
+  "version": "0.3.5",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/AbdoAlaa2025/aladdin-ads-releases/releases/download/v0.3.5-vc17/aladdin-ads-0.3.5-vc17.apk",
+  "sha256": "bc99bb5f7b8b9259c05848834e4f7d2e997e06eb62e11845905c6737dc3f9d4d",
+  "notes": "النسخة الاحتياطية بقت حقيقية: «تصدير نسخة كاملة» بيطلّع ملف JSON فيه كل البيانات (العملاء · أنواع الإعلانات · الطلبات · المدفوعات · باقات وأعمال وإعلانات الموقع · البين · وضع الموظف)، و«استيراد نسخة كاملة» بيرجّعها بعد تحقق كامل من الملف. والزرار القديم اللي كان بيقول «تحفظ كل حاجة في ملف» وهو مش بيعمله اتشال.",
   "package": "com.aladdinadv.wirdads"
 }
