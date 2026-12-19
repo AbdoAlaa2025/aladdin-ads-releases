@@ -1,0 +1,50 @@
+name: build-apk
+
+# بناء إعلانات علاء الدين من السورس الخاص جوه ريبو عام (السبب نفسه: دقايق الريبو الخاص).
+# السورس بيتسحب بـSRC_PAT، والـAPK بيطلع موقّع debug — التوقيع الحقيقي برّه،
+# وبعدين tools/publish_apk.sh قبل أي رفع.
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: السورس من الريبو الخاص
+        uses: actions/checkout@v4
+        with:
+          repository: AbdoAlaa2025/aladdin-ads-android
+          token: ${{ secrets.SRC_PAT }}
+          path: src
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.2'
+          cache: true
+
+      - name: الحزم
+        working-directory: src
+        run: flutter pub get
+
+      - name: بناء APK
+        working-directory: src
+        run: flutter build apk --release
+
+      - name: بصمة الملف
+        working-directory: src
+        run: sha256sum build/app/outputs/flutter-apk/app-release.apk | tee sha256.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ads-apk
+          path: |
+            src/build/app/outputs/flutter-apk/app-release.apk
+            src/sha256.txt
+          if-no-files-found: error
